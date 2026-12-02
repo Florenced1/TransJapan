@@ -1,0 +1,6 @@
+{
+  "name": "Transjapan · KokoTransit",
+  "description": "Origin-first Tokyo culinary and public transit accessibility explorer fusing ODPT/GTFS schedules, Project PLATEAU footprints, and Hokonavi barrier-free routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "PT Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-tj-navy: #003366;
+  --color-tj-blue: #004B8D;
+  --color-tj-cyan: #00AEEF;
+  --color-tj-red: #E31E24;
+  --color-tj-surface: #FFFFFF;
+  --color-tj-canvas: #F4F6F9;
+  --color-tj-border: #CBD5E1;
+  --color-tj-muted: #64748B;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: "PT Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Transjakarta Blue Range Slider */
+input[type="range"].tj-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].tj-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #004B8D;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0, 51, 102, 0.35);
+  cursor: grab;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].tj-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].tj-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #004B8D;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0, 51, 102, 0.35);
+  cursor: grab;
+}
+
+/* Custom thin scrollbar for telemetry sidebar */
+.tj-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.tj-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.tj-scroll::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+.tj-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
