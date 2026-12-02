@@ -154,6 +154,17 @@ export default function App() {
 
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden bg-[#F4F6F9]">
+      {!GOOGLE_MAPS_API_KEY && (
+        <div
+          role="status"
+          className="bg-amber-50 border-b border-amber-200 text-amber-900 px-4 py-2 text-xs md:text-sm text-center sticky top-0 z-50 shadow-sm shrink-0"
+        >
+          Google Maps API key is not configured for this build. Add{' '}
+          <code className="font-mono font-semibold">VITE_GOOGLE_MAPS_API_KEY</code> to your
+          environment or GitHub Actions secrets and rebuild.
+        </div>
+      )}
+
       {quotaExceeded && (
         <div
           role="status"
